@@ -402,3 +402,5 @@ required-features = ["cohere"]
 # if needed) once that PR merges and ships in a crates.io release.
 [patch.crates-io]
 openvino-genai = { git = "https://github.com/voxtype/openvino-rs", branch = "whisper-pipeline-with-properties" }
+# Local Parakeet unified encoder hook for the resident XDNA0 C ABI.
+parakeet-rs = { path = "crates/parakeet-rs" }
